@@ -6,3 +6,25 @@
 // Your function should handle sequences of any length greater than or equal to zero.
 // If the length is zero, return an empty array.
 // Note that the starting numbers are part of the sequence.
+
+function fibonacciSequence(startSequence, length) {
+  console.log(startSequence, length);
+  if (length == 0) {
+    return [];
+  } else if (length == 1) {
+    return [startSequence[0]];
+  } else if (length > 1) {
+    for (let i = 1; i < length - 1; i++) {
+      console.log(i);
+      let a = startSequence[i - 1];
+      let b = startSequence[i];
+      console.log(a, b);
+      startSequence.push(a + b);
+    }
+  }
+  console.log(startSequence);
+  //return length;
+  return startSequence;
+}
+
+fibonacciSequence([21, 32], 1);
